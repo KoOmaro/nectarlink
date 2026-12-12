@@ -1023,6 +1023,7 @@ turn it off and back on in **System Settings › Privacy & Security**.
 - **Camera and microphone starts on Android.** If Android refuses to start the webcam, mic
   or recorder, you can try again without a second background launch. Android refusing a
   pause, resume or stop request no longer closes the app.
+- You can keep typing while Messages prepares a large photo for MMS.
 - On Linux, you can stop sharing a window as your webcam even if ImageMagick stops responding.
 - Removing or changing a folder during sync no longer brings back its old sync history.
 - Webcam settings on Windows now suggest a restart if other apps show a still image after an update.
