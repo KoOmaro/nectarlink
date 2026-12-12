@@ -23460,206 +23460,211 @@ What it needs
     </message>
     <message>
         <location filename="../rust_strings.h" line="1120"/>
-        <source>Looping %1 · %2 × %3 · %4 fps</source>
+        <source>If other apps only show a still image after updating, restart your PC.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1121"/>
-        <source>Move NectarLink.app to the Applications folder, then try again.</source>
+        <source>Looping %1 · %2 × %3 · %4 fps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1122"/>
-        <source>Opening video file…</source>
+        <source>Move NectarLink.app to the Applications folder, then try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1123"/>
-        <source>PC window</source>
+        <source>Opening video file…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1124"/>
-        <source>Phone camera</source>
+        <source>PC window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1125"/>
-        <source>Phone screen</source>
+        <source>Phone camera</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1126"/>
-        <source>Playing a video file needs Windows&apos; Media Feature Pack. Add it in Settings › System › Optional features.</source>
+        <source>Phone screen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1127"/>
-        <source>Screen mirroring is turned off for this phone.</source>
+        <source>Playing a video file needs Windows&apos; Media Feature Pack. Add it in Settings › System › Optional features.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1128"/>
-        <source>Starting camera on %1…</source>
+        <source>Screen mirroring is turned off for this phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1129"/>
-        <source>Starting window capture…</source>
+        <source>Starting camera on %1…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1130"/>
-        <source>Stopped reading the video file.</source>
+        <source>Starting window capture…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1131"/>
-        <source>Streaming %1 · %2 × %3 · %4 fps</source>
+        <source>Stopped reading the video file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1132"/>
-        <source>Streaming %1 × %2 · %3 fps from %4</source>
+        <source>Streaming %1 · %2 × %3 · %4 fps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1133"/>
-        <source>Streaming %1&apos;s screen · %2 × %3 · %4 fps</source>
+        <source>Streaming %1 × %2 · %3 fps from %4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1134"/>
-        <source>That file didn&apos;t produce any video frames.</source>
+        <source>Streaming %1&apos;s screen · %2 × %3 · %4 fps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1135"/>
-        <source>That file doesn&apos;t have a video track this PC can read.</source>
+        <source>That file didn&apos;t produce any video frames.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1136"/>
-        <source>That window is no longer open.</source>
+        <source>That file doesn&apos;t have a video track this PC can read.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1137"/>
-        <source>The camera extension isn&apos;t inside this copy of NectarLink.app.</source>
+        <source>That window is no longer open.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1138"/>
-        <source>The camera extension request failed (%1).</source>
+        <source>The camera extension isn&apos;t inside this copy of NectarLink.app.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1139"/>
-        <source>The camera extension request failed: %1</source>
+        <source>The camera extension request failed (%1).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1140"/>
-        <source>The camera extension request was canceled.</source>
+        <source>The camera extension request failed: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1141"/>
-        <source>The camera extension wasn&apos;t approved in time. Click Set up again, then turn on NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
+        <source>The camera extension request was canceled.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1142"/>
-        <source>The camera extension will be ready after you restart your Mac.</source>
+        <source>The camera extension wasn&apos;t approved in time. Click Set up again, then turn on NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1143"/>
-        <source>The phone isn&apos;t connected.</source>
+        <source>The camera extension will be ready after you restart your Mac.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1144"/>
-        <source>The selected video file couldn&apos;t be found.</source>
+        <source>The phone isn&apos;t connected.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1145"/>
-        <source>The selected window was closed.</source>
+        <source>The selected video file couldn&apos;t be found.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1146"/>
-        <source>This PC can&apos;t decode that video file&apos;s format.</source>
+        <source>The selected window was closed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1147"/>
-        <source>This PC can&apos;t decode the phone&apos;s camera video.</source>
+        <source>This PC can&apos;t decode that video file&apos;s format.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1148"/>
-        <source>This copy of NectarLink doesn&apos;t include the camera extension. Install NectarLink from its DMG into the Applications folder.</source>
+        <source>This PC can&apos;t decode the phone&apos;s camera video.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1149"/>
-        <source>This phone can&apos;t share its screen. Update NectarLink on the phone.</source>
+        <source>This copy of NectarLink doesn&apos;t include the camera extension. Install NectarLink from its DMG into the Applications folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1150"/>
-        <source>This phone&apos;s app doesn&apos;t support Webcam yet. Update NectarLink on the phone.</source>
+        <source>This phone can&apos;t share its screen. Update NectarLink on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1151"/>
-        <source>To use this phone&apos;s screen as a webcam, turn on Screen mirroring and Webcam for it.</source>
+        <source>This phone&apos;s app doesn&apos;t support Webcam yet. Update NectarLink on the phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1152"/>
-        <source>Video file</source>
+        <source>To use this phone&apos;s screen as a webcam, turn on Screen mirroring and Webcam for it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1153"/>
-        <source>Waiting for %1 to share its screen…</source>
+        <source>Video file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1154"/>
-        <source>Waiting for your approval: turn on NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
+        <source>Waiting for %1 to share its screen…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1155"/>
-        <source>Webcam is turned off for this phone.</source>
+        <source>Waiting for your approval: turn on NectarLink Webcam in System Settings › General › Login Items &amp; Extensions › Camera Extensions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1156"/>
-        <source>Window capture isn&apos;t available on macOS yet.</source>
+        <source>Webcam is turned off for this phone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1157"/>
-        <source>macOS didn&apos;t let this copy of NectarLink install the camera extension: its signature or provisioning profile doesn&apos;t allow system extensions.</source>
+        <source>Window capture isn&apos;t available on macOS yet.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1158"/>
-        <source>macOS rejected the camera extension: %1</source>
+        <source>macOS didn&apos;t let this copy of NectarLink install the camera extension: its signature or provisioning profile doesn&apos;t allow system extensions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1159"/>
-        <source>video file</source>
+        <source>macOS rejected the camera extension: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../rust_strings.h" line="1160"/>
+        <source>video file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../rust_strings.h" line="1161"/>
         <source>window</source>
         <translation type="unfinished"></translation>
     </message>
