@@ -1023,6 +1023,7 @@ turn it off and back on in **System Settings › Privacy & Security**.
 - **Camera and microphone starts on Android.** If Android refuses to start the webcam, mic
   or recorder, you can try again without a second background launch. Android refusing a
   pause, resume or stop request no longer closes the app.
+- After a background update on Windows, NectarLink now refreshes the registration needed for browser tab previews.
 - Switching back to Stable on the PC clears the Nightly update offer.
 - When you set up away limits with an older PC, the phone asks you to choose the same network first.
 - Silencing a call on your phone no longer makes an older PC ring again.
